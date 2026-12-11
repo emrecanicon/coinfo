@@ -73,7 +73,7 @@ const AuthScreen = (function () {
           h('stop', { offset: '0%', stopColor: '#10B981', stopOpacity: 0.14 }), h('stop', { offset: '100%', stopColor: '#10B981', stopOpacity: 0 }))),
         h('path', { d: 'M0 100 L60 96 L110 86 L170 90 L230 66 L290 72 L350 50 L410 58 L470 30 L530 24 L588 12 L588 120 L0 120 Z', fill: 'url(#bgfill)' }),
         h('path', { d: 'M0 100 L60 96 L110 86 L170 90 L230 66 L290 72 L350 50 L410 58 L470 30 L530 24 L588 12', fill: 'none', stroke: '#10B981', strokeOpacity: 0.35, strokeWidth: 1.5, vectorEffect: 'non-scaling-stroke' })),
-      h('p', { className: 'absolute bottom-4 left-0 right-0 m-0 px-4 text-center font-mono text-[10px] text-dim/70' }, '© 2025 COINFO · Yatırım tavsiyesi değildir'));
+      h('p', { className: 'absolute bottom-4 left-0 right-0 m-0 px-4 text-center font-mono text-[10px] text-dim/70' }, '© 2026 COINFO · Yatırım tavsiyesi değildir'));
   }
 
   /* ---------- Form parçaları ---------- */
